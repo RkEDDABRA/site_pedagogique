@@ -5,3 +5,5 @@
 - [x] Relier la page dédiée à la route protégée et au bouton du cours.
 - [x] Vérifier figures, tableaux, sommaire actif et affichage aux largeurs 375, 768 et 1440 px.
 - [x] Ajouter `oo_-_Copie.docx` au cours Biologie cellulaire existant, avec sommaire et numérotation globale.
+- [ ] Remplacer le QR code/Padlet de l’onglet Activités réalisées du Master par les six affiches et descriptions du PDF, avec une fenêtre d’agrandissement accessible.
+- [ ] Vérifier la page Master sur ordinateur et mobile, puis confirmer l’absence de lien ou d’image QR résiduel.
