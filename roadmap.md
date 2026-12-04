@@ -7,3 +7,5 @@
 - [x] Ajouter `oo_-_Copie.docx` au cours Biologie cellulaire existant, avec sommaire et numérotation globale.
 - [ ] Remplacer le QR code/Padlet de l’onglet Activités réalisées du Master par les six affiches et descriptions du PDF, avec une fenêtre d’agrandissement accessible.
 - [ ] Vérifier la page Master sur ordinateur et mobile, puis confirmer l’absence de lien ou d’image QR résiduel.
+- [x] Protéger le serveur MCP par OAuth vérifié et préserver le retour au consentement après connexion.
+- [ ] Republier l’application pour appliquer la protection au serveur MCP hébergé.

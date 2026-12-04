@@ -32,6 +32,8 @@ const LicencePage = lazyWithRetry(() => import("./pages/LicencePage.tsx"));
 const MasterPage = lazyWithRetry(() => import("./pages/MasterPage.tsx"));
 const LaboratoirePage = lazyWithRetry(() => import("./pages/LaboratoirePage.tsx"));
 const CvPage = lazyWithRetry(() => import("./pages/CvPage.tsx"));
+const LoginPage = lazyWithRetry(() => import("./pages/LoginPage.tsx"));
+const OAuthConsent = lazyWithRetry(() => import("./pages/OAuthConsent.tsx"));
 const NotFound = lazyWithRetry(() => import("./pages/NotFound.tsx"));
 const CoursModesActionMicroorganismes = lazyWithRetry(
   () => import("./pages/cours/CoursModesActionMicroorganismes.tsx"),
@@ -97,6 +99,8 @@ const App = () => (
               />
               <Route path="/master" element={<MasterPage />} />
               <Route path="/laboratoire" element={<LaboratoirePage />} />
+              <Route path="/login" element={<LoginPage />} />
+              <Route path="/.lovable/oauth/consent" element={<OAuthConsent />} />
               <Route
                 path="/laboratoire/biologie-cellulaire"
                 element={

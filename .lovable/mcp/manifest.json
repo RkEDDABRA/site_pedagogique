@@ -3,13 +3,17 @@
   "sdk_version": "0.20.0",
   "path": "/functions/v1/mcp",
   "auth": {
-    "type": "none"
+    "type": "oauth",
+    "issuer": "https://ujjoexqyxpbzvdgnrwnb.supabase.co/auth/v1",
+    "accepted_audiences": [
+      "authenticated"
+    ]
   },
   "mcp": {
     "server": {
-      "name": "eddabra-portfolio-mcp",
+      "name": "rkia-eddabra",
       "version": "0.1.0",
-      "title": "Pr. Rkia EDDABRA — Portfolio MCP"
+      "title": "Rkia EDDABRA"
     },
     "tools": [
       {

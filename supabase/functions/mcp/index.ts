@@ -3,7 +3,7 @@
 // supabase function: mcp
 // Bundled from src/lib/mcp/index.ts by @lovable.dev/mcp-js.
 // src/lib/mcp/index.ts
-import { defineMcp } from "npm:@lovable.dev/mcp-js@0.20.0";
+import { auth, defineMcp } from "npm:@lovable.dev/mcp-js@0.20.0";
 
 // src/lib/mcp/tools/list-courses.ts
 import { defineTool } from "npm:@lovable.dev/mcp-js@0.20.0";
@@ -76,11 +76,16 @@ var get_contact_default = defineTool3({
 });
 
 // src/lib/mcp/index.ts
+var projectRef = "ujjoexqyxpbzvdgnrwnb";
 var mcp_default = defineMcp({
-  name: "eddabra-portfolio-mcp",
-  title: "Pr. Rkia EDDABRA \u2014 Portfolio MCP",
+  name: "rkia-eddabra",
+  title: "Rkia EDDABRA",
   version: "0.1.0",
   instructions: "Tools for the Pr. Rkia EDDABRA academic portfolio (ISPITS Agadir). Use `list_courses` to discover Sage-Femme S1 course pages, `get_course_url` to resolve a course id to its public URL, and `get_contact` for contact information.",
+  auth: auth.oauth.issuer({
+    issuer: `https://${projectRef}.supabase.co/auth/v1`,
+    acceptedAudiences: "authenticated"
+  }),
   tools: [list_courses_default, get_course_url_default, get_contact_default]
 });
 
